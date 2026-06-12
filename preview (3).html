@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Performance Marketing Strategie Leitfaden - WOWING Vorlage</title>
+<style>
+:root{
+  --navy:#003F5C; --navy2:#06344B; --navy3:#082B3E;
+  --gold:#E6B849; --gold2:#F4CF78; --paper:#F3F7F9; --white:#FFFFFF;
+  --ink:#0B2230; --muted:#6E828C; --line:#D9E4E8;
+  --green:#16A34A; --red:#DC2626; --blue:#2563EB; --orange:#D97706;
+}
+*{box-sizing:border-box;margin:0;padding:0} html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#E8EEF1;color:var(--ink);font-size:14px;line-height:1.55}
+.sheet{width:1160px;margin:28px auto;background:var(--paper);box-shadow:0 16px 50px rgba(0,0,0,.16);overflow:hidden}
+.topbar{background:var(--navy);color:var(--white);padding:24px 42px;display:flex;align-items:center;justify-content:space-between;gap:22px;border-bottom:1px solid rgba(255,255,255,.12)}
+.brand{display:flex;align-items:center;gap:14px}.mark{color:var(--gold);font-size:34px;font-weight:900;letter-spacing:-9px;margin-right:8px}.brand-title{font-size:19px;font-weight:900;text-transform:uppercase;letter-spacing:.06em}.brand-sub{font-size:10px;color:#A9C7D3;text-transform:uppercase;letter-spacing:.13em;margin-top:2px}
+.nav{display:flex;gap:14px;align-items:center;font-size:11px;text-transform:uppercase;letter-spacing:.06em;flex-wrap:wrap}.nav a{color:#fff;text-decoration:none;opacity:.9}.nav a:hover{color:var(--gold)}
+.print-btn{background:linear-gradient(180deg,var(--gold2),var(--gold));color:var(--navy3);border:0;border-radius:4px;padding:12px 18px;font-weight:900;cursor:pointer;box-shadow:0 2px 0 rgba(0,0,0,.14)}
+.actions{display:flex;gap:10px;align-items:center}.reset-btn{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:4px;padding:12px 14px;font-weight:900;cursor:pointer}.reset-btn:hover{border-color:var(--gold);color:var(--gold)}
+.hero{background:linear-gradient(140deg,var(--navy) 0%,var(--navy2) 58%,var(--navy3) 100%);color:white;padding:56px 72px 64px;display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
+.eyebrow{font-size:13px;text-transform:uppercase;font-weight:900;letter-spacing:.08em;margin-bottom:16px;color:#DCEAF0}h1{font-size:43px;line-height:1.05;margin-bottom:22px;text-transform:uppercase;letter-spacing:-.025em}h1 span{color:var(--gold)}.lead{font-size:17px;color:#DCEAF0;margin-bottom:24px;max-width:650px}.hero-list{display:grid;gap:10px;margin-top:20px}.hero-list div{display:flex;gap:12px;color:#F4FBFE;font-size:15px}.check{color:var(--gold);font-weight:900;font-size:18px;line-height:1}
+.hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.20);padding:28px;border-radius:8px;box-shadow:0 22px 45px rgba(0,0,0,.20)}.hero-card h2{font-size:19px;margin-bottom:18px;color:var(--gold);text-transform:uppercase;letter-spacing:.04em}.meta-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.meta-field{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);border-radius:4px;padding:12px;min-height:64px}.meta-label{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:#A9C7D3;font-weight:900;margin-bottom:6px}
+.editable{min-height:28px;outline:none;border-bottom:1px dashed rgba(255,255,255,.30);padding:2px 0}.editable:empty:before{content:attr(data-placeholder);color:rgba(255,255,255,.42);font-style:italic}.light .editable{border-bottom:1px dashed rgba(0,63,92,.28)}.light .editable:empty:before{color:#96A6AD}.tall{min-height:88px}.xtall{min-height:134px}.xxl{min-height:190px}
+.section{padding:48px 72px 54px;background:var(--paper);border-bottom:1px solid #D9E1E5}.section.dark{background:var(--navy);color:white}.section-head{display:flex;gap:22px;align-items:flex-start;margin-bottom:28px}.num{font-size:56px;font-weight:900;line-height:1;color:var(--gold);opacity:.8;min-width:78px}.section h2{font-size:29px;line-height:1.12;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:8px}.section h2 span{color:var(--gold)}.desc{color:#5F7280;max-width:760px;font-size:15px}.dark .desc{color:#CFE0E7}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:var(--white);border:1px solid #DCE4E8;border-radius:8px;padding:22px;margin-bottom:18px}.dark .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18)}.card-title{font-size:16px;font-weight:900;text-transform:uppercase;letter-spacing:.04em;margin-bottom:12px;color:var(--navy)}.dark .card-title{color:var(--gold)}.hint{font-size:12px;color:#6D7E88;margin-bottom:14px;border-left:3px solid var(--gold);padding-left:11px}.dark .hint{color:#CCE1EA}.field{background:#F8FAFB;border:1px solid #D9E3E7;border-radius:6px;padding:12px 14px;margin-bottom:12px}.dark .field{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.18)}.field-label{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:#69808C;font-weight:900;margin-bottom:7px}.dark .field-label{color:#B7D0DB}
+table{width:100%;border-collapse:collapse;margin-bottom:18px;background:white;border-radius:8px;overflow:hidden;border:1px solid #DDE5E9}th{background:var(--navy);color:white;font-size:11px;text-transform:uppercase;letter-spacing:.06em;text-align:left;padding:11px 12px}td{border-bottom:1px solid #E3E9EC;padding:12px;vertical-align:top;min-height:44px}tr:last-child td{border-bottom:0}td.key{background:#EDF3F6;font-weight:900;color:var(--navy);width:190px;font-size:12px;text-transform:uppercase;letter-spacing:.03em}.cell-edit{min-height:30px;outline:none;border-bottom:1px dashed rgba(0,63,92,.22)}.cell-edit:empty:before{content:attr(data-placeholder);color:#9AABB2;font-style:italic}.dark table{border-color:rgba(255,255,255,.18)}.dark td{color:var(--ink)}
+.checklist{display:grid;grid-template-columns:1fr 1fr;gap:10px}.check-item{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #DDE5E9;border-radius:6px;padding:12px}.dark .check-item{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.20);color:white}.box{appearance:none;-webkit-appearance:none;width:18px;height:18px;border:2px solid var(--gold);border-radius:3px;flex:0 0 auto;margin-top:1px;background:transparent;cursor:pointer;display:inline-grid;place-content:center}.box:checked{background:var(--gold)}.box:checked:after{content:'✓';font-size:14px;font-weight:900;color:var(--navy3);line-height:1}.check-item{cursor:pointer;user-select:none}.check-item strong{display:block;color:var(--navy);font-size:13px}.dark .check-item strong{color:white}.check-item span{font-size:12px;color:#627782}.dark .check-item span{color:#CFE0E7}
+.swot{display:grid;grid-template-columns:1fr 1fr;gap:4px;border-radius:8px;overflow:hidden;margin-bottom:18px}.swot-box{padding:20px;min-height:170px;background:#fff;border:1px solid #DDE5E9}.swot-box h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px;display:flex;align-items:center;gap:8px}.dot{width:10px;height:10px;border-radius:50%;display:inline-block}.s h3{color:var(--green)}.s .dot{background:var(--green)}.w h3{color:var(--red)}.w .dot{background:var(--red)}.o h3{color:var(--blue)}.o .dot{background:var(--blue)}.t h3{color:var(--orange)}.t .dot{background:var(--orange)}
+.pillbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}.pill{border:1px solid var(--gold);color:var(--gold);background:rgba(230,184,73,.08);border-radius:999px;padding:8px 12px;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.04em}.gold-note{background:linear-gradient(90deg,rgba(230,184,73,.18),rgba(230,184,73,.07));border-left:4px solid var(--gold);padding:16px 18px;border-radius:6px;margin-bottom:18px}.budget-box{background:linear-gradient(180deg,#fff,#F7FAFB);border:1px solid #DDE5E9;border-radius:8px;padding:20px;text-align:center}.budget-box strong{display:block;font-size:26px;color:var(--navy);margin:5px 0}.budget-box label{font-size:11px;text-transform:uppercase;color:#627782;font-weight:900;letter-spacing:.07em}.budget-box.recommended{border:2px solid var(--gold);box-shadow:0 10px 26px rgba(230,184,73,.18)}
+.funnel-row{display:grid;grid-template-columns:160px 1fr 1fr 1fr;gap:4px;margin-bottom:4px}.stage{background:var(--navy);color:var(--gold);font-weight:900;text-transform:uppercase;letter-spacing:.07em;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:6px;padding:12px;font-size:12px}.funnel-cell{background:white;border:1px solid #DDE5E9;border-radius:6px;padding:12px;min-height:92px}.funnel-cell b{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.07em;color:#70838D;margin-bottom:6px}.footer{background:var(--navy3);color:#CFE0E7;padding:30px 72px;display:grid;grid-template-columns:1fr 1fr;gap:22px;font-size:12px}.footer strong{color:white}.small{font-size:12px;color:#647782}.dark .small{color:#D3E4EA}.toc{background:#082B3E;color:white;padding:26px 72px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.toc a{color:white;text-decoration:none;border:1px solid rgba(255,255,255,.12);padding:10px;border-radius:6px;font-size:11px;text-transform:uppercase;letter-spacing:.05em}.toc a span{color:var(--gold);font-weight:900;margin-right:5px}
+@media print{body{background:white}.sheet{width:100%;margin:0;box-shadow:none}.actions,.print-btn,.reset-btn,.nav{display:none}.section{page-break-inside:avoid}.hero,.section{padding:38px 44px}.toc{display:none}@page{size:A4;margin:0}}
+@media(max-width:980px){.sheet{width:100%;margin:0}.hero,.grid2,.grid3,.grid4,.checklist,.funnel-row,.footer,.toc{grid-template-columns:1fr}.nav{display:none}.hero,.section{padding:34px 24px}h1{font-size:34px}.topbar{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<div class="sheet light">
+<header class="topbar">
+  <div class="brand"><div class="mark">///</div><div><div class="brand-title">WOWING PMM Vorlage</div><div class="brand-sub">Performance Marketing Manager Leitfaden</div></div></div>
+  <nav class="nav"><a href="#brief">Brief</a><a href="#analyse">Analyse</a><a href="#zielgruppe">Zielgruppe</a><a href="#ziele">Ziele</a><a href="#funnel">Funnel</a><a href="#tracking">Tracking</a></nav>
+  <div class="actions"><button class="print-btn" onclick="window.print()">PDF / Drucken</button><button class="reset-btn" type="button" onclick="resetTemplate()">Zuruecksetzen</button></div>
+</header>
+<section class="hero">
+  <div>
+    <div class="eyebrow">Professionelle Arbeitsvorlage fuer Unternehmen & Kundenprojekte</div>
+    <h1>Performance <span>Marketing Strategie</span> Leitfaden</h1>
+    <p class="lead">Wiederverwendbare PMM-Vorlage fuer Analyse, Strategie, Budget, Funnel, Kampagnen, Tracking, Testing und Reporting. Entwickelt, um aus einem Kundenprojekt eine messbare Performance-Marketing-Strategie zu erstellen.</p>
+    <div class="hero-list">
+      <div><span class="check">✓</span><span>Abfrage: Was ist vorhanden, was fehlt, was wird zwingend benoetigt?</span></div>
+      <div><span class="check">✓</span><span>Strategie: SWOT, Zielgruppen, Buyer Persona, Value Proposition, SMART-Ziele.</span></div>
+      <div><span class="check">✓</span><span>Umsetzung: Budget, Funnel, Creatives, Tracking, Testplan, Reporting und Go-/No-Go.</span></div>
+    </div>
+  </div>
+  <div class="hero-card">
+    <h2>Projekt-Steckbrief</h2>
+    <div class="meta-grid">
+      <div class="meta-field"><span class="meta-label">Kunde / Unternehmen</span><div class="editable" contenteditable="true" data-placeholder="Name eintragen"></div></div>
+      <div class="meta-field"><span class="meta-label">Projekt / Produkt</span><div class="editable" contenteditable="true" data-placeholder="Kampagne, Produkt, Launch"></div></div>
+      <div class="meta-field"><span class="meta-label">Ansprechpartner Kundenseite</span><div class="editable" contenteditable="true" data-placeholder="Name / Rolle"></div></div>
+      <div class="meta-field"><span class="meta-label">Datum / Version</span><div class="editable" contenteditable="true" data-placeholder="TT.MM.JJJJ / V1"></div></div>
+      <div class="meta-field" style="grid-column:1/-1"><span class="meta-label">Ziel des Dokuments</span><div class="editable" contenteditable="true" data-placeholder="z.B. Kick-off, Budgetfreigabe, Kampagnenstart, Strategieworkshop"></div></div>
+    </div>
+  </div>
+</section>
+<div class="toc"><a href="#brief"><span>00</span>Brief</a><a href="#analyse"><span>01</span>Analyse</a><a href="#zielgruppe"><span>02</span>Zielgruppe</a><a href="#ziele"><span>03</span>Ziele</a><a href="#positionierung"><span>04</span>Angebot</a><a href="#funnel"><span>05</span>Funnel</a><a href="#creative"><span>06</span>Creative</a><a href="#tracking"><span>07</span>Tracking</a><a href="#testing"><span>08</span>Testing</a><a href="#next"><span>09</span>Next Steps</a></div>
+<section class="section" id="brief">
+  <div class="section-head"><div class="num">00</div><div><h2>Dokumenteninfo & <span>Arbeitsrahmen</span></h2><p class="desc">Kein Unterschriftenbereich. Diese Angaben laufen als professionelle Dokumentenzuordnung mit.</p></div></div>
+  <div class="grid2">
+    <div class="card"><div class="card-title">Vorlage / Herausgeber</div>
+      <div class="gold-note"><strong>WOWING GmbH</strong><br><br>Europastr. 12 · 72622 Nürtingen · Deutschland<br>E-Mail: support@wowing.com</div>
+      <div class="field"><span class="field-label">Erstellt von</span><div class="editable" contenteditable="true" data-placeholder="Harald Haug">Harald Haug</div></div>
+      <div class="field"><span class="field-label">Interner Zweck</span><div class="editable tall" contenteditable="true" data-placeholder="Wofuer wird diese Vorlage im Unternehmen genutzt?"></div></div>
+    </div>
+    <div class="card"><div class="card-title">Projekt-Briefing in 5 Saetzen</div>
+      <div class="field"><span class="field-label">1. Ausgangslage</span><div class="editable" contenteditable="true" data-placeholder="Wo steht das Unternehmen aktuell?"></div></div>
+      <div class="field"><span class="field-label">2. Wachstumsziel</span><div class="editable" contenteditable="true" data-placeholder="Was soll durch Performance Marketing erreicht werden?"></div></div>
+      <div class="field"><span class="field-label">3. Engpass</span><div class="editable" contenteditable="true" data-placeholder="Was verhindert aktuell Wachstum?"></div></div>
+      <div class="field"><span class="field-label">4. Budgetrahmen</span><div class="editable" contenteditable="true" data-placeholder="Welcher Media Spend / Projektumfang ist realistisch?"></div></div>
+      <div class="field"><span class="field-label">5. Entscheidung</span><div class="editable" contenteditable="true" data-placeholder="Was muss nach dem Meeting entschieden sein?"></div></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="analyse">
+  <div class="section-head"><div class="num">01</div><div><h2>Unternehmens- & <span>Marktanalyse</span></h2><p class="desc">Ausgangslage, Produkt, Markt, Wettbewerb und vorhandene Ressourcen pruefen.</p></div></div>
+  <div class="grid2">
+    <div class="card"><div class="card-title">1.1 Business-Kontext</div>
+      <div class="field"><span class="field-label">Was verkauft das Unternehmen?</span><div class="editable tall" contenteditable="true" data-placeholder="Produkte, Dienstleistungen, Pakete, Preisspanne"></div></div>
+      <div class="field"><span class="field-label">Geschaeftsmodell</span><div class="editable" contenteditable="true" data-placeholder="B2B, B2C, D2C, E-Commerce, Leadgenerierung, SaaS, Beratung"></div></div>
+      <div class="field"><span class="field-label">Umsatztreiber</span><div class="editable" contenteditable="true" data-placeholder="Bestseller, Kernangebote, High-Ticket, Wiederkaeufe, Abos"></div></div>
+      <div class="field"><span class="field-label">Aktuelle Marketingkanaele</span><div class="editable" contenteditable="true" data-placeholder="SEO, Google Ads, Meta, TikTok, LinkedIn, E-Mail, Partner"></div></div>
+    </div>
+    <div class="card"><div class="card-title">1.2 Was ist vorhanden?</div>
+      <div class="checklist">
+        <label class="check-item"><input type="checkbox" class="box"><div><strong>Website / Landingpage</strong><span>URL, CMS, Ansprechpartner</span></div></label>
+        <label class="check-item"><input type="checkbox" class="box"><div><strong>Shop / Checkout</strong><span>Warenkorb, Zahlung, Versand</span></div></label>
+        <label class="check-item"><input type="checkbox" class="box"><div><strong>Tracking</strong><span>GA4, GTM, Pixel, CAPI</span></div></label>
+        <label class="check-item"><input type="checkbox" class="box"><div><strong>Content</strong><span>Bilder, Videos, UGC, Cases</span></div></label>
+        <label class="check-item"><input type="checkbox" class="box"><div><strong>Produktfeed / CRM</strong><span>Merchant Center, CRM, E-Mail</span></div></label>
+        <label class="check-item"><input type="checkbox" class="box"><div><strong>Trust / Proof</strong><span>Bewertungen, Referenzen, Zertifikate</span></div></label>
+      </div>
+      <div class="field" style="margin-top:14px"><span class="field-label">Fehlende Pflichtmaterialien</span><div class="editable tall" contenteditable="true" data-placeholder="Was wird zwingend vor Kampagnenstart benoetigt?"></div></div>
+    </div>
+  </div>
+  <div class="card"><div class="card-title">1.3 Wettbewerbsanalyse</div><p class="hint">3 bis 5 Wettbewerber vergleichen: Angebot, Positionierung, Preis, Kanaele, Creatives, Trust und Schwachstellen.</p>
+    <table><thead><tr><th>Wettbewerber</th><th>Angebot / Preis</th><th>Kanaele</th><th>Starke Claims / Creatives</th><th>Chance fuer uns</th></tr></thead><tbody>
+      <tr><td><div class="cell-edit" contenteditable="true" data-placeholder="Name"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+      <tr><td><div class="cell-edit" contenteditable="true" data-placeholder="Name"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+      <tr><td><div class="cell-edit" contenteditable="true" data-placeholder="Name"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+    </tbody></table>
+  </div>
+  <div class="card"><div class="card-title">1.4 SWOT-Analyse</div>
+    <div class="swot">
+      <div class="swot-box s"><h3><span class="dot"></span>Staerken</h3><div class="editable xtall" contenteditable="true" data-placeholder="Produkt, Marke, Expertise, Marge, Community, Proof..."></div></div>
+      <div class="swot-box w"><h3><span class="dot"></span>Schwaechen</h3><div class="editable xtall" contenteditable="true" data-placeholder="Tracking, Shop, Content, Conversion, Preis, Ressourcen..."></div></div>
+      <div class="swot-box o"><h3><span class="dot"></span>Chancen</h3><div class="editable xtall" contenteditable="true" data-placeholder="Neue Zielgruppen, Nische, Bundles, Kanalmix, Retention..."></div></div>
+      <div class="swot-box t"><h3><span class="dot"></span>Risiken</h3><div class="editable xtall" contenteditable="true" data-placeholder="Wettbewerb, geringe Marge, lange Sales Cycles, Tracking-Luecken..."></div></div>
+    </div>
+  </div>
+</section>
+<section class="section dark" id="zielgruppe">
+  <div class="section-head"><div class="num">02</div><div><h2>Zielgruppen, ICP & <span>Buyer Persona</span></h2><p class="desc">Wer soll kaufen, warum jetzt, was haelt sie ab und welche Botschaft bewegt sie?</p></div></div>
+  <div class="card"><div class="card-title">2.1 Segmentierung / ICP</div>
+    <table><thead><tr><th>Segment</th><th>Beschreibung</th><th>Problem / Need</th><th>Kaufkraft / Deal Value</th><th>Prioritaet</th></tr></thead><tbody>
+      <tr><td><div class="cell-edit" contenteditable="true" data-placeholder="Segment 1"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+      <tr><td><div class="cell-edit" contenteditable="true" data-placeholder="Segment 2"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+      <tr><td><div class="cell-edit" contenteditable="true" data-placeholder="Segment 3"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+    </tbody></table>
+  </div>
+  <div class="grid2">
+    <div class="card"><div class="card-title">2.2 Buyer Persona</div>
+      <div class="field"><span class="field-label">Persona-Name / Rolle</span><div class="editable" contenteditable="true" data-placeholder="z.B. ambitionierter Entscheider, Einkaufsleiter, Shop-Kunde"></div></div>
+      <div class="field"><span class="field-label">Demografie / Firmografie</span><div class="editable tall" contenteditable="true" data-placeholder="Alter, Position, Branche, Unternehmensgroesse, Region, Kaufkraft"></div></div>
+      <div class="field"><span class="field-label">Kaufausloeser</span><div class="editable tall" contenteditable="true" data-placeholder="Was muss passieren, damit diese Persona aktiv sucht oder kauft?"></div></div>
+      <div class="field"><span class="field-label">Einwaende / Huerden</span><div class="editable tall" contenteditable="true" data-placeholder="Preis, Risiko, Vertrauen, Zeit, Komplexitaet, fehlender Proof"></div></div>
+    </div>
+    <div class="card"><div class="card-title">2.3 Jobs, Pains, Gains</div>
+      <table><tbody>
+        <tr><td class="key">Jobs</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Was will die Zielgruppe erledigen oder erreichen?"></div></td></tr>
+        <tr><td class="key">Pains</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Welche Probleme, Aengste, Reibungen bestehen?"></div></td></tr>
+        <tr><td class="key">Gains</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Welche positiven Ergebnisse wuenscht sie sich?"></div></td></tr>
+        <tr><td class="key">Trigger</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Welche Ereignisse loesen Kaufbereitschaft aus?"></div></td></tr>
+        <tr><td class="key">Entscheidungskriterien</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Preis, Qualitaet, ROI, Sicherheit, Lieferzeit, Referenzen..."></div></td></tr>
+      </tbody></table>
+    </div>
+  </div>
+</section>
+<section class="section" id="ziele">
+  <div class="section-head"><div class="num">03</div><div><h2>Ziele, SMART & <span>Wirtschaftlichkeit</span></h2><p class="desc">Performance Marketing muss messbar und wirtschaftlich geplant werden: Ziel, Budget, Marge, Break-even und KPI-Logik.</p></div></div>
+  <div class="card"><div class="card-title">3.1 SMART-Ziel</div><p class="hint">Spezifisch, messbar, attraktiv, realistisch und terminiert. Nicht nur Reichweite, sondern Business-Ergebnis formulieren.</p>
+    <div class="field"><span class="field-label">SMART-Ziel als Satz</span><div class="editable tall" contenteditable="true" data-placeholder="Wir wollen mit [Kanal/Kampagne] fuer [Produkt/Zielgruppe] im Zeitraum [Datum] [Zielwert] erreichen, bei einem Budget von [Betrag] und einer Ziel-KPI von [ROAS/CPA/CPL/CVR]."></div></div>
+  </div>
+  <div class="grid3">
+    <div class="budget-box"><label>Minimum-Test</label><strong contenteditable="true">1.000 €</strong><div class="small">nur erste Signale</div></div>
+    <div class="budget-box recommended"><label>Solider Test</label><strong contenteditable="true">1.500-2.500 €</strong><div class="small">sinnvolle Lernphase</div></div>
+    <div class="budget-box"><label>Skalierbarer Test</label><strong contenteditable="true">ab 3.000 €</strong><div class="small">schneller lernen & skalieren</div></div>
+  </div>
+  <div class="card" style="margin-top:18px"><div class="card-title">3.2 Unit Economics / Profitabilitaet</div>
+    <table><tbody>
+      <tr><td class="key">AOV / Warenkorb</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Durchschnittlicher Warenkorb oder Auftragswert"></div></td><td class="key">Bruttomarge</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Marge nach Wareneinsatz / variablen Kosten"></div></td></tr>
+      <tr><td class="key">Break-even ROAS</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Umsatz / Deckungsbeitrag, ab wann rentabel?"></div></td><td class="key">Ziel-CPA / CPL</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Maximaler Preis pro Kauf oder Lead"></div></td></tr>
+      <tr><td class="key">LTV / Wiederkauf</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Customer Lifetime Value, Wiederkaufsrate, Abo-Potenzial"></div></td><td class="key">Sales Cycle</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Bei B2B: Dauer von Lead bis Abschluss"></div></td></tr>
+    </tbody></table>
+  </div>
+</section>
+<section class="section" id="positionierung">
+  <div class="section-head"><div class="num">04</div><div><h2>Positionierung, Angebot & <span>Landingpage</span></h2><p class="desc">Die beste Kampagne kann nicht retten, wenn Angebot, Botschaft oder Landingpage nicht kaufbereit sind.</p></div></div>
+  <div class="grid2">
+    <div class="card"><div class="card-title">4.1 Value Proposition</div>
+      <div class="field"><span class="field-label">Klares Nutzenversprechen</span><div class="editable tall" contenteditable="true" data-placeholder="Fuer wen? Welches Problem? Welches Ergebnis? Warum glaubwuerdig?"></div></div>
+      <div class="field"><span class="field-label">Proof / Trust</span><div class="editable tall" contenteditable="true" data-placeholder="Bewertungen, Cases, Zahlen, Zertifikate, Garantien, Expertenstatus"></div></div>
+      <div class="field"><span class="field-label">Haupt-CTA</span><div class="editable" contenteditable="true" data-placeholder="Kaufen, Anfrage stellen, Termin buchen, Demo anfordern"></div></div>
+    </div>
+    <div class="card"><div class="card-title">4.2 Angebotslogik</div>
+      <table><tbody>
+        <tr><td class="key">Einstiegsangebot</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Low-ticket, Erstkauf, Leadmagnet, Starter-Set"></div></td></tr>
+        <tr><td class="key">Kernangebot</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Hauptprodukt, Beratung, Bundle, Abo, Service"></div></td></tr>
+        <tr><td class="key">Upsell / Cross-sell</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Hoeherer Warenkorb, Premium-Paket, Add-ons"></div></td></tr>
+        <tr><td class="key">Garantie / Risikoabbau</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Rueckgabe, Beratung, Probephase, Support, Referenzen"></div></td></tr>
+      </tbody></table>
+    </div>
+  </div>
+  <div class="card"><div class="card-title">4.3 Landingpage- & CRO-Check</div>
+    <div class="checklist">
+      <label class="check-item"><input type="checkbox" class="box"><div><strong>Hero klar</strong><span>Wer, Problem, Ergebnis, CTA in 5 Sekunden</span></div></label>
+      <label class="check-item"><input type="checkbox" class="box"><div><strong>Trust sichtbar</strong><span>Bewertungen, Logos, Cases, Zahlen</span></div></label>
+      <label class="check-item"><input type="checkbox" class="box"><div><strong>Einwaende beantwortet</strong><span>FAQ, Risiko, Preis, Lieferzeit, Sicherheit</span></div></label>
+      <label class="check-item"><input type="checkbox" class="box"><div><strong>Mobile First</strong><span>Speed, CTA, Scrolltiefe, Checkout</span></div></label>
+      <label class="check-item"><input type="checkbox" class="box"><div><strong>Tracking aktiv</strong><span>Events und UTM funktionieren</span></div></label>
+      <label class="check-item"><input type="checkbox" class="box"><div><strong>Angebot kaufbereit</strong><span>Preis, Bundle, CTA, naechster Schritt</span></div></label>
+    </div>
+  </div>
+</section>
+<section class="section dark" id="funnel">
+  <div class="section-head"><div class="num">05</div><div><h2>Funnel, Kanaele & <span>Budgetplan</span></h2><p class="desc">Kanalwahl und Budgetverteilung nach Funnel-Stufe, Zielgruppe, Datenlage und Ziel-KPI.</p></div></div>
+  <div class="card"><div class="card-title">5.1 Funnel-Architektur</div>
+    <div class="funnel-row"><div class="stage">Awareness</div><div class="funnel-cell"><b>Ziel</b><div class="editable" contenteditable="true" data-placeholder="Problem bewusst machen"></div></div><div class="funnel-cell"><b>Kanaele</b><div class="editable" contenteditable="true" data-placeholder="Meta, TikTok, YouTube, Display"></div></div><div class="funnel-cell"><b>KPI</b><div class="editable" contenteditable="true" data-placeholder="CPM, CTR, Video Views"></div></div></div>
+    <div class="funnel-row"><div class="stage">Consideration</div><div class="funnel-cell"><b>Ziel</b><div class="editable" contenteditable="true" data-placeholder="Vergleich, Proof, Vertrauen"></div></div><div class="funnel-cell"><b>Kanaele</b><div class="editable" contenteditable="true" data-placeholder="Search, Retargeting, Landingpage"></div></div><div class="funnel-cell"><b>KPI</b><div class="editable" contenteditable="true" data-placeholder="CPC, ATC, Lead Rate"></div></div></div>
+    <div class="funnel-row"><div class="stage">Conversion</div><div class="funnel-cell"><b>Ziel</b><div class="editable" contenteditable="true" data-placeholder="Kauf, Anfrage, Termin"></div></div><div class="funnel-cell"><b>Kanaele</b><div class="editable" contenteditable="true" data-placeholder="Shopping, Search, Retargeting"></div></div><div class="funnel-cell"><b>KPI</b><div class="editable" contenteditable="true" data-placeholder="CPA, CPL, ROAS, CVR"></div></div></div>
+    <div class="funnel-row"><div class="stage">Retention</div><div class="funnel-cell"><b>Ziel</b><div class="editable" contenteditable="true" data-placeholder="Wiederkauf, Upsell, Referral"></div></div><div class="funnel-cell"><b>Kanaele</b><div class="editable" contenteditable="true" data-placeholder="E-Mail, CRM, Remarketing"></div></div><div class="funnel-cell"><b>KPI</b><div class="editable" contenteditable="true" data-placeholder="LTV, Wiederkauf, E-Mail Umsatz"></div></div></div>
+  </div>
+  <div class="grid2"><div class="card"><div class="card-title">5.2 Kanalstrategie</div><table><tbody>
+    <tr><td class="key">Google Search</td><td><div class="cell-edit" contenteditable="true" data-placeholder="High Intent Keywords, Brand, Non-Brand, Lead/Kauf"></div></td></tr>
+    <tr><td class="key">Shopping / PMax</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Produktfeed, Bestseller, Margen, Segmente"></div></td></tr>
+    <tr><td class="key">Meta / TikTok</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Creative Testing, Demand Gen, Retargeting"></div></td></tr>
+    <tr><td class="key">LinkedIn</td><td><div class="cell-edit" contenteditable="true" data-placeholder="B2B, ABM, Entscheider, Leadgen"></div></td></tr>
+  </tbody></table></div><div class="card"><div class="card-title">5.3 Budgetverteilung</div><table><tbody>
+    <tr><td class="key">Cold Traffic</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Prozent / Betrag / Ziel"></div></td></tr>
+    <tr><td class="key">Retargeting</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Prozent / Betrag / Ziel"></div></td></tr>
+    <tr><td class="key">Testing</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Creative-, Landingpage-, Offer-Tests"></div></td></tr>
+    <tr><td class="key">Reserve</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Puffer fuer Gewinner-Creatives / Skalierung"></div></td></tr>
+  </tbody></table></div></div>
+</section>
+<section class="section" id="creative">
+  <div class="section-head"><div class="num">06</div><div><h2>Creative Strategy & <span>Messaging</span></h2><p class="desc">Creative ist in vielen Accounts der groesste Hebel. Die Vorlage zwingt zu Angles, Hooks, Proof und klarer Produktionsverantwortung.</p></div></div>
+  <div class="card"><div class="card-title">6.1 Angles & Hooks</div>
+    <table><thead><tr><th>Angle</th><th>Hook</th><th>Visual-Idee</th><th>Proof</th><th>CTA</th></tr></thead><tbody>
+      <tr><td><div class="cell-edit" contenteditable="true" data-placeholder="Problem-Angle"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+      <tr><td><div class="cell-edit" contenteditable="true" data-placeholder="Trust-Angle"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+      <tr><td><div class="cell-edit" contenteditable="true" data-placeholder="Offer-Angle"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+    </tbody></table>
+  </div>
+  <div class="grid2"><div class="card"><div class="card-title">6.2 Content, der zwingend benoetigt wird</div><div class="checklist">
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>Produkt / Angebot</strong><span>klare Bilder, Anwendung, Details</span></div></label>
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>Founder / Team</strong><span>Vertrauen, Expertise, Gesicht</span></div></label>
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>Social Proof</strong><span>Bewertungen, Kunden, Cases</span></div></label>
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>Ergebnis / Transformation</strong><span>Vorher/Nachher nur richtlinienkonform</span></div></label>
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>UGC / Native Clips</strong><span>authentische Nutzung</span></div></label>
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>Brand Assets</strong><span>Logo, Farben, Fonts, Claims</span></div></label>
+  </div></div><div class="card"><div class="card-title">6.3 Creative-Brief</div>
+    <div class="field"><span class="field-label">Pflichtformate</span><div class="editable tall" contenteditable="true" data-placeholder="z.B. 3 Videos 9:16, 5 Statics 1:1, 2 Retargeting Creatives, 1 Testimonial"></div></div>
+    <div class="field"><span class="field-label">Copy-Framework</span><div class="editable tall" contenteditable="true" data-placeholder="Hook -> Relevanz -> Problem -> Loesung -> Proof -> CTA"></div></div>
+    <div class="field"><span class="field-label">No-Gos / Rechtliches</span><div class="editable tall" contenteditable="true" data-placeholder="Keine falschen Versprechen, Richtlinien, Markenrechte, DSGVO, Branchenregeln"></div></div>
+  </div></div>
+</section>
+<section class="section dark" id="tracking">
+  <div class="section-head"><div class="num">07</div><div><h2>Tracking, Daten & <span>Reporting</span></h2><p class="desc">Ohne saubere Daten keine Steuerung. Dieser Abschnitt ist Pflicht vor jedem Kampagnenstart.</p></div></div>
+  <div class="grid2"><div class="card"><div class="card-title">7.1 Tracking-Check</div><div class="checklist">
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>GA4</strong><span>Property, Events, E-Commerce</span></div></label>
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>Google Tag Manager</strong><span>Container, Trigger, Tags</span></div></label>
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>Meta Pixel / CAPI</strong><span>Browser + Server Events</span></div></label>
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>Google Ads</strong><span>Conversions, Enhanced Conversions</span></div></label>
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>Consent Mode</strong><span>DSGVO / CMP / Opt-in</span></div></label>
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>UTM-Standard</strong><span>saubere Kampagnenbenennung</span></div></label>
+  </div></div><div class="card"><div class="card-title">7.2 Events & KPI-Framework</div><table><tbody>
+    <tr><td class="key">Pflicht-Events</td><td><div class="cell-edit" contenteditable="true" data-placeholder="PageView, ViewContent, AddToCart, Checkout, Purchase, Lead, Booked Call"></div></td></tr>
+    <tr><td class="key">Primary KPI</td><td><div class="cell-edit" contenteditable="true" data-placeholder="ROAS, CPA, CPL, Umsatz, Pipeline, Neukunden"></div></td></tr>
+    <tr><td class="key">Secondary KPI</td><td><div class="cell-edit" contenteditable="true" data-placeholder="CTR, CPC, CPM, CVR, AOV, Bounce, Scrolltiefe"></div></td></tr>
+    <tr><td class="key">Dashboard</td><td><div class="cell-edit" contenteditable="true" data-placeholder="Looker Studio, Ads Manager, GA4, CRM Reporting"></div></td></tr>
+  </tbody></table></div></div>
+  <div class="card"><div class="card-title">7.3 UTM- & Naming-Konvention</div><table><tbody>
+    <tr><td class="key">utm_source</td><td><div class="cell-edit" contenteditable="true" data-placeholder="google, meta, linkedin, tiktok, newsletter"></div></td></tr>
+    <tr><td class="key">utm_medium</td><td><div class="cell-edit" contenteditable="true" data-placeholder="cpc, paid_social, email, organic"></div></td></tr>
+    <tr><td class="key">utm_campaign</td><td><div class="cell-edit" contenteditable="true" data-placeholder="kunde_ziel_produkt_funnelphase_datum"></div></td></tr>
+    <tr><td class="key">utm_content</td><td><div class="cell-edit" contenteditable="true" data-placeholder="angle_format_hook_version"></div></td></tr>
+  </tbody></table></div>
+</section>
+<section class="section" id="testing">
+  <div class="section-head"><div class="num">08</div><div><h2>Testing, Optimierung & <span>Lernplan</span></h2><p class="desc">Die erste Phase ist Validierung. Es wird definiert, was getestet wird, wann entschieden wird und was danach passiert.</p></div></div>
+  <div class="card"><div class="card-title">8.1 Experiment Backlog</div><table><thead><tr><th>Hypothese</th><th>Variable</th><th>Testdauer</th><th>Entscheidungs-KPI</th><th>Aktion bei Erfolg / Misserfolg</th></tr></thead><tbody>
+    <tr><td><div class="cell-edit" contenteditable="true" data-placeholder="Wenn wir X testen, erwarten wir Y"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+    <tr><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+    <tr><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+  </tbody></table></div>
+  <div class="grid2"><div class="card"><div class="card-title">8.2 Optimierungsregeln</div><div class="editable xtall" contenteditable="true" data-placeholder="Wann wird pausiert, skaliert, Budget verschoben, Creative ersetzt, Landingpage angepasst?"></div></div><div class="card"><div class="card-title">8.3 Reporting-Rhythmus</div><div class="editable xtall" contenteditable="true" data-placeholder="Tagescheck, Wochenreport, Monatsreview, Strategie-Review, Verantwortliche"></div></div></div>
+</section>
+<section class="section" id="next">
+  <div class="section-head"><div class="num">09</div><div><h2>Go-/No-Go, Verantwortlichkeiten & <span>Naechste Schritte</span></h2><p class="desc">Das Meeting endet mit klaren Entscheidungen, Verantwortlichen und einem Startplan.</p></div></div>
+  <div class="grid2"><div class="card"><div class="card-title">9.1 Go-/No-Go-Kriterien</div><div class="checklist">
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>Budget geklaert</strong><span>Media Spend und Testdauer bestaetigt</span></div></label>
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>Tracking validiert</strong><span>Events feuern korrekt</span></div></label>
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>Landingpage bereit</strong><span>CTA, Trust, Mobile, Speed</span></div></label>
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>Content vorhanden</strong><span>Minimum-Creatives liegen vor</span></div></label>
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>Recht geprueft</strong><span>Claims, Datenschutz, Richtlinien</span></div></label>
+    <label class="check-item"><input type="checkbox" class="box"><div><strong>Reporting steht</strong><span>Dashboard und Verantwortliche klar</span></div></label>
+  </div></div><div class="card"><div class="card-title">9.2 RACI / Verantwortlichkeiten</div><table><thead><tr><th>Bereich</th><th>Responsible</th><th>Accountable</th><th>Input benoetigt von</th></tr></thead><tbody>
+    <tr><td>Kampagnenstrategie</td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+    <tr><td>Content / Creatives</td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+    <tr><td>Tracking / Technik</td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+    <tr><td>Reporting / Entscheidungen</td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+  </tbody></table></div></div>
+  <div class="card"><div class="card-title">9.3 Massnahmenplan</div><table><thead><tr><th>Aufgabe</th><th>Verantwortlich</th><th>Deadline</th><th>Status</th></tr></thead><tbody>
+    <tr><td><div class="cell-edit" contenteditable="true" data-placeholder="z.B. Tracking-Zugaenge anfragen"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+    <tr><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+    <tr><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+    <tr><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td><td><div class="cell-edit" contenteditable="true"></div></td></tr>
+  </tbody></table></div>
+</section>
+<footer class="footer">
+  <div><strong>WOWING GmbH</strong><br>vertreten durch den Geschaeftsführer Michael Pauli<br>Europastr. 12 · 72622 Nürtingen · Deutschland<br>support@wowing.com</div>
+  <div><strong>Performance Marketing Strategie Leitfaden</strong><br>Erstellt von: Harald Haug<br>Universelle Vorlage fuer Firmen, Kundenprojekte und interne Kick-offs. Keine Unterschrift erforderlich.</div>
+</footer>
+</div>
+<script>
+var STORAGE_KEY = 'wowing_pmm_master_template_v3';
+function getState(){
+  try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch(e){ return {}; }
+}
+function setState(state){
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+}
+function saveEditable(index, value){
+  var state = getState();
+  state.editables = state.editables || {};
+  state.editables[index] = value;
+  setState(state);
+}
+function saveCheckbox(index, checked){
+  var state = getState();
+  state.checkboxes = state.checkboxes || {};
+  state.checkboxes[index] = checked;
+  setState(state);
+}
+function restoreTemplate(){
+  var state = getState();
+  document.querySelectorAll('[contenteditable="true"]').forEach(function(el, index){
+    if(state.editables && Object.prototype.hasOwnProperty.call(state.editables, index)){
+      el.innerText = state.editables[index];
+    }
+  });
+  document.querySelectorAll('input.box[type="checkbox"]').forEach(function(el, index){
+    if(state.checkboxes && Object.prototype.hasOwnProperty.call(state.checkboxes, index)){
+      el.checked = !!state.checkboxes[index];
+    }
+  });
+}
+function resetTemplate(){
+  if(confirm('Alle eingetragenen Inhalte und Checkboxen wirklich zuruecksetzen?')){
+    localStorage.removeItem(STORAGE_KEY);
+    document.querySelectorAll('[contenteditable="true"]').forEach(function(el){
+      if(el.dataset.placeholder){ el.innerText = ''; }
+    });
+    document.querySelectorAll('input.box[type="checkbox"]').forEach(function(el){ el.checked = false; });
+  }
+}
+document.querySelectorAll('[contenteditable="true"]').forEach(function(el, index){
+  el.addEventListener('paste', function(e){
+    e.preventDefault();
+    var text=(e.clipboardData||window.clipboardData).getData('text/plain');
+    document.execCommand('insertText', false, text);
+  });
+  el.addEventListener('input', function(){ saveEditable(index, el.innerText); });
+});
+document.querySelectorAll('input.box[type="checkbox"]').forEach(function(el, index){
+  el.addEventListener('change', function(){ saveCheckbox(index, el.checked); });
+});
+restoreTemplate();
+</script>
+</body>
+</html>
